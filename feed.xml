@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>全球每日简报</title>
+    <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+    <atom:link href="https://zwzsdy.github.io/daily-brief-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-cn</language>
+    <description>每天 08:00 早报 + 18:51 晚报的全球新闻简报：30+ 跨国多语种信源，每条只有标题和内容总结，帮你高效掌握世界全貌。AI 语音合成，适合通勤、运动时背景收听。</description>
+    <itunes:author>Global Daily Brief</itunes:author>
+    <itunes:owner>
+      <itunes:name>Global Daily Brief</itunes:name>
+      <itunes:email>zwzsdy@users.noreply.github.com</itunes:email>
+    </itunes:owner>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="News">
+      <itunes:category text="Daily News"/>
+    </itunes:category>
+    <itunes:image href="https://zwzsdy.github.io/daily-brief-podcast/cover.jpg"/>
+    <image>
+      <url>https://zwzsdy.github.io/daily-brief-podcast/cover.jpg</url>
+      <title>全球每日简报</title>
+      <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+    </image>
+    <lastBuildDate>Sat, 19 Dec 2026 18:52:43 +0800</lastBuildDate>
+    <item>
+      <title>晚报 · 2026-12-19</title>
+      <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+      <guid isPermaLink="false">global-daily-brief-2026-12-19-pm</guid>
+      <pubDate>Sat, 19 Dec 2026 20:05:00 +0800</pubDate>
+      <description><![CDATA[美国批准对以色列约60亿美元军售：美方批准向以色列出售约60亿美元武器，另有报道称特朗普政府正推进约70亿美元军售。自停火协议达成以来，加沙仍有至少1735名巴勒斯坦人丧生。 联合国安理会未选出新秘书长，由高官代理：安理会同意由一名联合国高级官员短期代理领导该组织，这是自1961年以来首次未能选出新任秘书长。 厄瓜多尔洪灾致11人死亡、12人失踪：西部圣维森特（San Vicente）和曼塔（Manta）遭强降雨引发的洪水袭击，与厄尔尼诺风暴有关。总统诺沃亚（Daniel Noboa）已宣布紧急状态。 伊朗在霍尔木兹海峡扩大袭击：在结束战争的谈判停滞之际，伊朗扩大了对霍尔木兹海峡及周边船只的打击范围和强度。以色列时报称，袭击船只的是无人机和导弹，而非水雷。 中国发布首部与外军联合训练法规：习近平签署《中外联合军事训练条例》，自1月1日起施行，规范联合演习从筹划、执行到评估各环节的职责与程序。 法国部署7万警力应对抗议：从马赛到巴……]]></description>
+      <itunes:summary><![CDATA[美国批准对以色列约60亿美元军售：美方批准向以色列出售约60亿美元武器，另有报道称特朗普政府正推进约70亿美元军售。自停火协议达成以来，加沙仍有至少1735名巴勒斯坦人丧生。 联合国安理会未选出新秘书长，由高官代理：安理会同意由一名联合国高级官员短期代理领导该组织，这是自1961年以来首次未能选出新任秘书长。 厄瓜多尔洪灾致11人死亡、12人失踪：西部圣维森特（San Vicente）和曼塔（Manta）遭强降雨引发的洪水袭击，与厄尔尼诺风暴有关。总统诺沃亚（Daniel Noboa）已宣布紧急状态。 伊朗在霍尔木兹海峡扩大袭击：在结束战争的谈判停滞之际，伊朗扩大了对霍尔木兹海峡及周边船只的打击范围和强度。以色列时报称，袭击船只的是无人机和导弹，而非水雷。 中国发布首部与外军联合训练法规：习近平签署《中外联合军事训练条例》，自1月1日起施行，规范联合演习从筹划、执行到评估各环节的职责与程序。 法国部署7万警力应对抗议：从马赛到巴……]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:04:29</itunes:duration>
+      <enclosure url="https://zwzsdy.github.io/daily-brief-podcast/audio/brief-2026-12-19-pm.mp3" length="1611216" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>早报 · 2026-12-19</title>
+      <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+      <guid isPermaLink="false">global-daily-brief-2026-12-19-am</guid>
+      <pubDate>Sat, 19 Dec 2026 08:05:00 +0800</pubDate>
+      <description><![CDATA[特朗普称明年将安排与金正恩会面：特朗普18日表示，与朝鲜最高领导人金正恩的会面将于明年安排。此前他多次称两人关系良好，但朝方尚未公开回应。 特朗普威胁撤走驻韩美军，要求首尔多付钱：特朗普18日称，若韩国不承担更多驻军费用，美国可能撤出驻韩美军，重申其长期要求盟友分担防务开支的主张。 罗马尼亚近海三艘船只遭无人机袭击，一船长失踪：袭击分两波发生在靠近乌克兰边境的苏利纳港附近，三艘船只被击中，一名船长失踪。 美国参议院通过约1.4万亿美元农业法案：参议院18日通过该法案，此前众议院已表决通过。法案同时包含加快对台军售与收紧外国人购地审查的条款。 美国防授权法案因伊朗战争拨款受阻，芯片出口管制承压：众议院以205票对216票否决1.15万亿美元国防授权法案，为本月第三次。该法案搁置使三项芯片出口管制措施面临风险，参议院正做最后努力。 乌克兰前总司令扎卢日内辞去驻英大使职务：乌克兰一名高级官员18日称，因与泽连斯基分歧被解职的前武装部队……]]></description>
+      <itunes:summary><![CDATA[特朗普称明年将安排与金正恩会面：特朗普18日表示，与朝鲜最高领导人金正恩的会面将于明年安排。此前他多次称两人关系良好，但朝方尚未公开回应。 特朗普威胁撤走驻韩美军，要求首尔多付钱：特朗普18日称，若韩国不承担更多驻军费用，美国可能撤出驻韩美军，重申其长期要求盟友分担防务开支的主张。 罗马尼亚近海三艘船只遭无人机袭击，一船长失踪：袭击分两波发生在靠近乌克兰边境的苏利纳港附近，三艘船只被击中，一名船长失踪。 美国参议院通过约1.4万亿美元农业法案：参议院18日通过该法案，此前众议院已表决通过。法案同时包含加快对台军售与收紧外国人购地审查的条款。 美国防授权法案因伊朗战争拨款受阻，芯片出口管制承压：众议院以205票对216票否决1.15万亿美元国防授权法案，为本月第三次。该法案搁置使三项芯片出口管制措施面临风险，参议院正做最后努力。 乌克兰前总司令扎卢日内辞去驻英大使职务：乌克兰一名高级官员18日称，因与泽连斯基分歧被解职的前武装部队……]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:08:22</itunes:duration>
+      <enclosure url="https://zwzsdy.github.io/daily-brief-podcast/audio/brief-2026-12-19-am.mp3" length="3010176" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>晚报 · 2026-12-18</title>
+      <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+      <guid isPermaLink="false">global-daily-brief-2026-12-18-pm</guid>
+      <pubDate>Fri, 18 Dec 2026 20:05:00 +0800</pubDate>
+      <description><![CDATA[乌克兰袭击克里米亚大桥，俄称拦截341架无人机：乌方对连接俄罗斯与克里米亚的刻赤大桥发动袭击，俄方任命的克里米亚负责人称交通已暂停、应急部门到场，损毁程度尚不明确。俄国防部称夜间拦截341架乌克兰无人机。 日本防卫开支增至4100亿美元，高市早苗称增幅54%：日本首相高市早苗宣布将防卫开支提高54%，以应对北京不断增长的军力。朝鲜官媒同日批评日本以「阴谋方式」推进核潜艇建设，称东京正走向「战争国家」。 韩国抗议日本修订安保文件重申独岛主权：韩方就日本在修订后的安保文件中再次主张对争议岛屿（独岛/竹岛）拥有主权提出抗议。 兰佩杜萨岛沉船致14名移民死亡，32人获救：一艘橡皮艇在接近意大利地中海岛屿兰佩杜萨南侧Cala Maluk时触礁沉没，14人溺亡、32人获救。 伊朗天然气短缺，延长线上授课并警告高消费：伊朗因供应短缺在全国周期性限电，并延长学校线上授课；官方警告天然气消费过高。 尼泊尔民众在以色列使馆外抗议维和人员遇袭身亡：四……]]></description>
+      <itunes:summary><![CDATA[乌克兰袭击克里米亚大桥，俄称拦截341架无人机：乌方对连接俄罗斯与克里米亚的刻赤大桥发动袭击，俄方任命的克里米亚负责人称交通已暂停、应急部门到场，损毁程度尚不明确。俄国防部称夜间拦截341架乌克兰无人机。 日本防卫开支增至4100亿美元，高市早苗称增幅54%：日本首相高市早苗宣布将防卫开支提高54%，以应对北京不断增长的军力。朝鲜官媒同日批评日本以「阴谋方式」推进核潜艇建设，称东京正走向「战争国家」。 韩国抗议日本修订安保文件重申独岛主权：韩方就日本在修订后的安保文件中再次主张对争议岛屿（独岛/竹岛）拥有主权提出抗议。 兰佩杜萨岛沉船致14名移民死亡，32人获救：一艘橡皮艇在接近意大利地中海岛屿兰佩杜萨南侧Cala Maluk时触礁沉没，14人溺亡、32人获救。 伊朗天然气短缺，延长线上授课并警告高消费：伊朗因供应短缺在全国周期性限电，并延长学校线上授课；官方警告天然气消费过高。 尼泊尔民众在以色列使馆外抗议维和人员遇袭身亡：四……]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:07:38</itunes:duration>
+      <enclosure url="https://zwzsdy.github.io/daily-brief-podcast/audio/brief-2026-12-18-pm.mp3" length="2750544" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>早报 · 2026-12-18</title>
+      <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+      <guid isPermaLink="false">global-daily-brief-2026-12-18-am</guid>
+      <pubDate>Fri, 18 Dec 2026 08:05:00 +0800</pubDate>
+      <description><![CDATA[美国国会推翻特朗普否决，爱泼斯坦档案法案成法：美国国会两院推翻特朗普对爱泼斯坦档案公开法案的否决，法案正式生效。特朗普此前称该法案危及受害者隐私、使官员面临法律「攻击」；司法部表示可能对该法提出挑战。新法使国会议员、州总检察长和受害者更易获取司法部此前未公开的材料。 武契奇全票当选塞尔维亚前进党主席：塞尔维亚前进党在贝尔格莱德萨瓦中心举行大会，武契奇全票当选新任党主席。 普京称俄军控制乌军多个重要防御枢纽：普京在俄国防部部务扩大会议上总结 2026 年俄军作战情况，称俄方控制了乌军多个重要防御枢纽。同日，泽连斯基感谢欧洲领导人在 G20 峰会上的支持，称本周欧洲的反应让他想起 2022 年战争爆发之初的团结。 英国首相伯纳姆拟废除上议院，改设民选参议院：英国首相安迪·伯纳姆（Andy Burnham）公布十年「重置」英国计划，提出废除有 700 年历史、成员由离任首相终身任命的非民选上议院，以民选机构取代，目标在 2030 年前……]]></description>
+      <itunes:summary><![CDATA[美国国会推翻特朗普否决，爱泼斯坦档案法案成法：美国国会两院推翻特朗普对爱泼斯坦档案公开法案的否决，法案正式生效。特朗普此前称该法案危及受害者隐私、使官员面临法律「攻击」；司法部表示可能对该法提出挑战。新法使国会议员、州总检察长和受害者更易获取司法部此前未公开的材料。 武契奇全票当选塞尔维亚前进党主席：塞尔维亚前进党在贝尔格莱德萨瓦中心举行大会，武契奇全票当选新任党主席。 普京称俄军控制乌军多个重要防御枢纽：普京在俄国防部部务扩大会议上总结 2026 年俄军作战情况，称俄方控制了乌军多个重要防御枢纽。同日，泽连斯基感谢欧洲领导人在 G20 峰会上的支持，称本周欧洲的反应让他想起 2022 年战争爆发之初的团结。 英国首相伯纳姆拟废除上议院，改设民选参议院：英国首相安迪·伯纳姆（Andy Burnham）公布十年「重置」英国计划，提出废除有 700 年历史、成员由离任首相终身任命的非民选上议院，以民选机构取代，目标在 2030 年前……]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:07:49</itunes:duration>
+      <enclosure url="https://zwzsdy.github.io/daily-brief-podcast/audio/brief-2026-12-18-am.mp3" length="2816928" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>晚报 · 2026-12-17</title>
+      <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+      <guid isPermaLink="false">global-daily-brief-2026-12-17-pm</guid>
+      <pubDate>Thu, 17 Dec 2026 20:05:00 +0800</pubDate>
+      <description><![CDATA[菲律宾参议院裁定弹劾莎拉·杜特尔特，终身禁选公职：菲律宾参议院以 20 名在场议员中 14 票赞成，裁定副总统莎拉·杜特尔特（Sara Duterte）在任内积累无法解释的财富，弹劾罪名成立。她将被免职，并终身不得再竞选公职，这对已宣布将角逐 2028 年总统选举的 48 岁前市长构成重大打击。 美国众议院第三次否决 1.15 万亿美元国防授权法案：众议院再度否决总额 1.15 万亿美元的国防授权法案，争议焦点为对伊朗作战的经费安排。若无法通过，将是 65 年来该法案首次未能成法。 联合国安理会第 11 次未能就古特雷斯继任者达成一致：安理会 15 个成员国再次未能就下一任联合国秘书长人选达成共识，本周五（12 月 18 日）是圣诞与新年休会前的最后一个工作日。中方媒体称，僵局凸显「地缘政治复杂性」。 俄军袭击扎波罗热与哈尔科夫，致 8 死数十伤：路透社报道，俄罗斯对乌克兰扎波罗热和哈尔科夫的打击造成 8 人死亡、数十人受伤。 ……]]></description>
+      <itunes:summary><![CDATA[菲律宾参议院裁定弹劾莎拉·杜特尔特，终身禁选公职：菲律宾参议院以 20 名在场议员中 14 票赞成，裁定副总统莎拉·杜特尔特（Sara Duterte）在任内积累无法解释的财富，弹劾罪名成立。她将被免职，并终身不得再竞选公职，这对已宣布将角逐 2028 年总统选举的 48 岁前市长构成重大打击。 美国众议院第三次否决 1.15 万亿美元国防授权法案：众议院再度否决总额 1.15 万亿美元的国防授权法案，争议焦点为对伊朗作战的经费安排。若无法通过，将是 65 年来该法案首次未能成法。 联合国安理会第 11 次未能就古特雷斯继任者达成一致：安理会 15 个成员国再次未能就下一任联合国秘书长人选达成共识，本周五（12 月 18 日）是圣诞与新年休会前的最后一个工作日。中方媒体称，僵局凸显「地缘政治复杂性」。 俄军袭击扎波罗热与哈尔科夫，致 8 死数十伤：路透社报道，俄罗斯对乌克兰扎波罗热和哈尔科夫的打击造成 8 人死亡、数十人受伤。 ……]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:09:31</itunes:duration>
+      <enclosure url="https://zwzsdy.github.io/daily-brief-podcast/audio/brief-2026-12-17-pm.mp3" length="3423168" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>早报 · 2026-12-17</title>
+      <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+      <guid isPermaLink="false">global-daily-brief-2026-12-17-am</guid>
+      <pubDate>Thu, 17 Dec 2026 08:05:00 +0800</pubDate>
+      <description><![CDATA[美最高法院受理特朗普上诉，涉卡罗尔诽谤案：美国最高法院同意审理特朗普对作家 E. Jean Carroll 诽谤案判决的上诉。此前法院判令特朗普支付 8300 万美元赔偿，因其否认卡罗尔关于性侵的指控。 以军炮击叙利亚境内联合国设施，尼泊尔维和人员死亡：联合国称，以色列炮火击中叙利亚南部一处联合国设施，造成尼泊尔维和人员死亡。以军称炮弹「意外」命中戈兰高地的联合国阵地；尼泊尔方面称有 3 名维和人员遇难。 印度与欧盟签署自贸协定：莫迪在布鲁塞尔宣布印欧自贸协定签署，称这是印欧关系的「历史性转折点」。欧盟委员会主席冯德莱恩称其为「协议之母」，协定覆盖约 20 亿人口和全球四分之一 GDP。 古特雷斯卸任前批评大国导致世界战乱：即将卸任的联合国秘书长古特雷斯在告别讲话中，将全球多地冲突归咎于大国。他称安理会分裂与强权政治使联合国难以履行维护和平的职责。 爱泼斯坦档案公开法午夜生效，特朗普未签署：要求公开爱泼斯坦相关档案的法律在午夜自……]]></description>
+      <itunes:summary><![CDATA[美最高法院受理特朗普上诉，涉卡罗尔诽谤案：美国最高法院同意审理特朗普对作家 E. Jean Carroll 诽谤案判决的上诉。此前法院判令特朗普支付 8300 万美元赔偿，因其否认卡罗尔关于性侵的指控。 以军炮击叙利亚境内联合国设施，尼泊尔维和人员死亡：联合国称，以色列炮火击中叙利亚南部一处联合国设施，造成尼泊尔维和人员死亡。以军称炮弹「意外」命中戈兰高地的联合国阵地；尼泊尔方面称有 3 名维和人员遇难。 印度与欧盟签署自贸协定：莫迪在布鲁塞尔宣布印欧自贸协定签署，称这是印欧关系的「历史性转折点」。欧盟委员会主席冯德莱恩称其为「协议之母」，协定覆盖约 20 亿人口和全球四分之一 GDP。 古特雷斯卸任前批评大国导致世界战乱：即将卸任的联合国秘书长古特雷斯在告别讲话中，将全球多地冲突归咎于大国。他称安理会分裂与强权政治使联合国难以履行维护和平的职责。 爱泼斯坦档案公开法午夜生效，特朗普未签署：要求公开爱泼斯坦相关档案的法律在午夜自……]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:08:35</itunes:duration>
+      <enclosure url="https://zwzsdy.github.io/daily-brief-podcast/audio/brief-2026-12-17-am.mp3" length="3091968" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>晚报 · 2026-12-16</title>
+      <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+      <guid isPermaLink="false">global-daily-brief-2026-12-16-pm</guid>
+      <pubDate>Wed, 16 Dec 2026 20:05:00 +0800</pubDate>
+      <description><![CDATA[欧洲多国转向与以色列关系正常化：半岛电视台梳理欧洲部分曾支持巴勒斯坦的国家近期与以色列接触升温的动向；以色列新任外长在首次表态中称将推动与巴勒斯坦关系出现「重大变化」。以色列新政府上台后，耶路撒冷发生针对阿拉伯裔司机的袭击，一名公交车司机受伤，新政府承诺严打。 巴基斯坦俾路支省袭击致 10 死：巴基斯坦军方称，俾路支省一处公路遭武装分子袭击，10 名平民与 1 名士兵死亡，事发在巴里克（Barrick）矿区遇袭数日之后。巴方指认袭击者为「印度支持的恐怖分子」，印度方面未予回应。 印度部落抗议者冲击邦议会：要求土地与就业的部落抗议者冲入印度某邦议会，与警方爆发冲突，围困持续约两小时，反对党对此提出批评。 印度阿桑索尔煤矿爆炸死亡升至 18 人：西孟加拉邦阿桑索尔煤矿爆炸后，救援人员找到 10 名矿工遗体，此前已回收 7 具严重腐坏遗体，仍有人员被困井下。 波黑塞族共和国新总理就任：伊戈尔·多迪克（Igor Dodik）经议会投票出……]]></description>
+      <itunes:summary><![CDATA[欧洲多国转向与以色列关系正常化：半岛电视台梳理欧洲部分曾支持巴勒斯坦的国家近期与以色列接触升温的动向；以色列新任外长在首次表态中称将推动与巴勒斯坦关系出现「重大变化」。以色列新政府上台后，耶路撒冷发生针对阿拉伯裔司机的袭击，一名公交车司机受伤，新政府承诺严打。 巴基斯坦俾路支省袭击致 10 死：巴基斯坦军方称，俾路支省一处公路遭武装分子袭击，10 名平民与 1 名士兵死亡，事发在巴里克（Barrick）矿区遇袭数日之后。巴方指认袭击者为「印度支持的恐怖分子」，印度方面未予回应。 印度部落抗议者冲击邦议会：要求土地与就业的部落抗议者冲入印度某邦议会，与警方爆发冲突，围困持续约两小时，反对党对此提出批评。 印度阿桑索尔煤矿爆炸死亡升至 18 人：西孟加拉邦阿桑索尔煤矿爆炸后，救援人员找到 10 名矿工遗体，此前已回收 7 具严重腐坏遗体，仍有人员被困井下。 波黑塞族共和国新总理就任：伊戈尔·多迪克（Igor Dodik）经议会投票出……]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:07:47</itunes:duration>
+      <enclosure url="https://zwzsdy.github.io/daily-brief-podcast/audio/brief-2026-12-16-pm.mp3" length="2803968" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>早报 · 2026-12-16</title>
+      <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+      <guid isPermaLink="false">global-daily-brief-2026-12-16-am</guid>
+      <pubDate>Wed, 16 Dec 2026 08:05:00 +0800</pubDate>
+      <description><![CDATA[俄乌完成开战以来最大规模战俘交换：首批交换周二在白俄罗斯进行，双方各释放 1702 名军人，共 3404 人，无平民。该协议于上月阿布扎比谈判中达成，由美国斡旋。 俄导弹夜袭基辅致 7 死，特朗普促泽连斯基下台：俄军周二晚间以弹道导弹袭击基辅，至少 7 人死亡、10 人受伤，并造成供暖中断。特朗普在 G20 场边称俄方比泽连斯基更愿意谈和平，并鼓励乌领导人若有助于结束战争就「让位」；RT 报道称特朗普要求泽连斯基举行选举。 G20 闭幕：最终宣言未提乌克兰战争：迈阿密峰会以「多拉尔宣言」收尾，几乎全体成员签署，但文本未提及乌克兰战争。马克龙表示遗憾，巴西因文本对气候问题沉默而拒签；加拿大、巴西、墨西哥会后宣布深化贸易合作。 习近平与特朗普在迈阿密会晤：当地时间 12 月 15 日，习近平在 G20 峰会期间与特朗普举行会晤，并在峰会「能源富足」与「创新」议题发表讲话。特朗普称将在与习近平的晚宴上讨论 AI 护栏问题。 特朗普称土……]]></description>
+      <itunes:summary><![CDATA[俄乌完成开战以来最大规模战俘交换：首批交换周二在白俄罗斯进行，双方各释放 1702 名军人，共 3404 人，无平民。该协议于上月阿布扎比谈判中达成，由美国斡旋。 俄导弹夜袭基辅致 7 死，特朗普促泽连斯基下台：俄军周二晚间以弹道导弹袭击基辅，至少 7 人死亡、10 人受伤，并造成供暖中断。特朗普在 G20 场边称俄方比泽连斯基更愿意谈和平，并鼓励乌领导人若有助于结束战争就「让位」；RT 报道称特朗普要求泽连斯基举行选举。 G20 闭幕：最终宣言未提乌克兰战争：迈阿密峰会以「多拉尔宣言」收尾，几乎全体成员签署，但文本未提及乌克兰战争。马克龙表示遗憾，巴西因文本对气候问题沉默而拒签；加拿大、巴西、墨西哥会后宣布深化贸易合作。 习近平与特朗普在迈阿密会晤：当地时间 12 月 15 日，习近平在 G20 峰会期间与特朗普举行会晤，并在峰会「能源富足」与「创新」议题发表讲话。特朗普称将在与习近平的晚宴上讨论 AI 护栏问题。 特朗普称土……]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:06:39</itunes:duration>
+      <enclosure url="https://zwzsdy.github.io/daily-brief-podcast/audio/brief-2026-12-16-am.mp3" length="2392560" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>晚报 · 2026-12-15</title>
+      <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+      <guid isPermaLink="false">global-daily-brief-2026-12-15-pm</guid>
+      <pubDate>Tue, 15 Dec 2026 20:05:00 +0800</pubDate>
+      <description><![CDATA[G20 峰会：欧洲领导人就乌克兰战争当面质问普京：在迈阿密举行的 G20 峰会上，多位欧洲领导人就俄乌战争向普京施压，泽连斯基感谢欧洲领导人并呼吁特朗普政府加大对莫斯科的压力。特朗普回应称结束战争「需要双方配合」，反驳欧洲领导人对普京的批评。半岛电视台指出，峰会首日乌克兰议题占据主导，但几乎未提及加沙战事。 以色列新总理艾森科特就任，内塔尼亚胡动员支持者：加迪·艾森科特（Gadi Eisenkot）就任以色列总理，新政府承诺与内塔尼亚胡时代切割。内塔尼亚胡则动员支持者反对新政府，其抗议活动以暴力收场，他称「我们才刚刚开始」。半岛电视台指出，尽管政府更迭，加沙的杀戮仍在继续。 委内瑞拉赦免逾千名政治抗议被拘者：委内瑞拉颁布赦免令，赦免超过 1000 名因政治抗议被拘留者。一个倡导组织确认，法令发布后数小时内已有 141 名以上政治犯获释。 哥伦比亚与古巴、尼加拉瓜断交：哥伦比亚总统阿韦拉多·德拉埃斯普列利亚（Abelardo de……]]></description>
+      <itunes:summary><![CDATA[G20 峰会：欧洲领导人就乌克兰战争当面质问普京：在迈阿密举行的 G20 峰会上，多位欧洲领导人就俄乌战争向普京施压，泽连斯基感谢欧洲领导人并呼吁特朗普政府加大对莫斯科的压力。特朗普回应称结束战争「需要双方配合」，反驳欧洲领导人对普京的批评。半岛电视台指出，峰会首日乌克兰议题占据主导，但几乎未提及加沙战事。 以色列新总理艾森科特就任，内塔尼亚胡动员支持者：加迪·艾森科特（Gadi Eisenkot）就任以色列总理，新政府承诺与内塔尼亚胡时代切割。内塔尼亚胡则动员支持者反对新政府，其抗议活动以暴力收场，他称「我们才刚刚开始」。半岛电视台指出，尽管政府更迭，加沙的杀戮仍在继续。 委内瑞拉赦免逾千名政治抗议被拘者：委内瑞拉颁布赦免令，赦免超过 1000 名因政治抗议被拘留者。一个倡导组织确认，法令发布后数小时内已有 141 名以上政治犯获释。 哥伦比亚与古巴、尼加拉瓜断交：哥伦比亚总统阿韦拉多·德拉埃斯普列利亚（Abelardo de……]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:08:35</itunes:duration>
+      <enclosure url="https://zwzsdy.github.io/daily-brief-podcast/audio/brief-2026-12-15-pm.mp3" length="3089520" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>早报 · 2026-12-15</title>
+      <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+      <guid isPermaLink="false">global-daily-brief-2026-12-15-am</guid>
+      <pubDate>Tue, 15 Dec 2026 08:05:00 +0800</pubDate>
+      <description><![CDATA[全球每日简报 2026-12-15]]></description>
+      <itunes:summary><![CDATA[全球每日简报 2026-12-15]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:08:01</itunes:duration>
+      <enclosure url="https://zwzsdy.github.io/daily-brief-podcast/audio/brief-2026-12-15-am.mp3" length="2884464" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>全球简报 2026-12-14</title>
+      <link>https://zwzsdy.github.io/daily-brief-podcast/</link>
+      <guid isPermaLink="false">global-daily-brief-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0800</pubDate>
+      <description><![CDATA[今日一句：G20 峰会在特朗普的佛州高尔夫俱乐部开场，普京以视频方式回归、泽连斯基未获邀请——同一场会议，西方与俄方叙事截然不同；与此同时，一场 5.8 级地震、一次全球云服务中断和一轮 AI 相关资产抛售，构成了今天另外三条主线。 G20 峰会在特朗普佛州私人俱乐部举行，普京视频出席、泽连斯基未获邀请：特朗普在佛罗里达州自家高尔夫俱乐部主持为期两天的 G20 会谈，议题以贸易为主；中国国家主席习近平出席，俄罗斯总统普京可能以视频连线方式参与。欧洲领导人对其不邀请乌克兰总统泽连斯基的决定表示不安。特朗普在会上呼吁「尊重普京」，英国方面（Burnham）则表态将在会上就乌克兰问题当面质问普京。 以色列内阁批准对 10 月 7 日袭击失职的独立国家调查：以色列新政府投票启动独立调查，审查 2023 年 10 月 7 日哈马斯袭击前的决策失误（约 1200 人死亡、251 人被掳为人质）。调查将部分涉及前总理内塔尼亚胡在任期间的行为；……]]></description>
+      <itunes:summary><![CDATA[今日一句：G20 峰会在特朗普的佛州高尔夫俱乐部开场，普京以视频方式回归、泽连斯基未获邀请——同一场会议，西方与俄方叙事截然不同；与此同时，一场 5.8 级地震、一次全球云服务中断和一轮 AI 相关资产抛售，构成了今天另外三条主线。 G20 峰会在特朗普佛州私人俱乐部举行，普京视频出席、泽连斯基未获邀请：特朗普在佛罗里达州自家高尔夫俱乐部主持为期两天的 G20 会谈，议题以贸易为主；中国国家主席习近平出席，俄罗斯总统普京可能以视频连线方式参与。欧洲领导人对其不邀请乌克兰总统泽连斯基的决定表示不安。特朗普在会上呼吁「尊重普京」，英国方面（Burnham）则表态将在会上就乌克兰问题当面质问普京。 以色列内阁批准对 10 月 7 日袭击失职的独立国家调查：以色列新政府投票启动独立调查，审查 2023 年 10 月 7 日哈马斯袭击前的决策失误（约 1200 人死亡、251 人被掳为人质）。调查将部分涉及前总理内塔尼亚胡在任期间的行为；……]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:13:59</itunes:duration>
+      <enclosure url="https://zwzsdy.github.io/daily-brief-podcast/audio/brief-2026-12-14.mp3" length="5034960" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
